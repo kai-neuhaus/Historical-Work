@@ -8,3 +8,14 @@ All the drawings were done with paper and pen. Times have changed and so has the
 Getting all the materials behind the wall to finish the job was also a problem.
 But in the end it did work.
 
+
+## My Diplomarbeit at Technische Universität Chemntiz-Zwickau
+### Untersuchung des Restgaseinschlusses in Mikrokavernen von Silizium-Drucksensoren (Investigation of Residual Inclusion of Gas in Microcavities of Silicon Pressure Sensors)
+[Diplomarbeit](Diplomarbeit.pdf)
+
+This work was performed at Bosch, Reutlingen, Germany.
+It was a nice experience working there and learning all the technology available at the time.
+
+The silicon structures were prepared in a dedicated clean room, and the investigation focused on determining whether the gases enclosed within the sealed cavities could be measured for production purposes.
+
+Interestingly, most measurement devices in the clean room had electronic readouts and were networked to the plant computer network, yet almost no one knew about it. I later learned that some leading scientists saw the use of computers as not doing real physics, and that my transferring data like that was not widely acknowledged as a valid method. Well, how times have changed.
