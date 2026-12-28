@@ -8,6 +8,15 @@ All the drawings were done with paper and pen. Times have changed and so has the
 Getting all the materials behind the wall to finish the job was also a problem.
 But in the end it did work.
 
+## Belegarbeit (Technische Universität Chemnitz-Zwickau)
+### Identifizierung von Kristallebenen an geätzten Silizium-Oberflächen (Identification of Crystal Planes on Etched Silicon Surfaces)
+[Belegarbeit TUC](belegarbeit_TUC.pdf)
+
+This final project was designed to demonstrate the end-to-end execution of an independent research study, from initial experimental setup and investigation through to final completion and documentation. Conducted and reviewed under the guidance of academic supervisors, the scope, rigor, and overall quality of the work are comparable to that of a master's-level thesis.
+
+Technically, the research focused on deepening the understanding and modeling of edge characteristics in silicon structures as a function of the angles of exposed crystal planes. By examining how crystallographic orientation governs facet formation and boundary behavior, the work aimed to bridge empirical observations with more reliable predictive models.
+
+At the time, this work was interesting and amazing to create micrometer scale geometries by setting mask shapes to a specific angles. By defining starter structures, the model proved practical for predicting resulting geometric shapes before committing to physical fabrication.
 
 ## My Diplomarbeit at Technische Universität Chemntiz-Zwickau
 ### Untersuchung des Restgaseinschlusses in Mikrokavernen von Silizium-Drucksensoren (Investigation of Residual Inclusion of Gas in Microcavities of Silicon Pressure Sensors)
